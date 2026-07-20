@@ -3444,7 +3444,9 @@ section { padding: 96px 0; }
   .hero h1 { font-size: clamp(2.2rem, 8.5vw, 3rem); }
   .hero-subtitle { color: rgba(255,255,255,0.85); max-width: 44ch; line-height: 1.55; }
   .hero-actions { display: flex; gap: 12px; }
-  .hero-actions .btn { flex: 1; justify-content: center; }
+  .hero-actions .btn { flex: 1; justify-content: center; white-space: nowrap; }
+  /* compact the oversized desktop btn-lg so labels stay on one line */
+  .hero-actions .btn-lg { padding: 14px 16px; font-size: 0.9rem; }
 
   /* stat row = glass tiles over the footage */
   .hero-stats {
