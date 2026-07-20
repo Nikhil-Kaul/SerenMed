@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- stomach -->
+  <path d="M50 12 C50 26 50 32 52 38 C40 44 30 56 30 72 C30 96 50 112 74 110 C94 108 106 94 104 78 C102 64 90 58 80 60 C72 62 68 68 68 74 C68 79 71 83 76 84"
+        fill="none" stroke="#CE4844" stroke-width="30" stroke-linecap="round"/>
+  <path d="M50 12 C50 26 50 32 52 38 C40 44 30 56 30 72 C30 96 50 112 74 110 C94 108 106 94 104 78 C102 64 90 58 80 60 C72 62 68 68 68 74 C68 79 71 83 76 84"
+        fill="none" stroke="#FA8F9A" stroke-width="22" stroke-linecap="round"/>
+  <!-- highlight -->
+  <path d="M44 58 C38 64 36 72 38 80" fill="none" stroke="#FFC7CE" stroke-width="7" stroke-linecap="round"/>
+  <!-- measuring tape -->
+  <g transform="rotate(-8 64 78)">
+    <rect x="18" y="68" width="92" height="22" rx="6" fill="#FFDFD8" stroke="#C0504D" stroke-width="3.5"/>
+    <g stroke="#C0504D" stroke-width="3" stroke-linecap="round">
+      <line x1="30" y1="70" x2="30" y2="79"/>
+      <line x1="44" y1="70" x2="44" y2="76"/>
+      <line x1="58" y1="70" x2="58" y2="79"/>
+      <line x1="72" y1="70" x2="72" y2="76"/>
+      <line x1="86" y1="70" x2="86" y2="79"/>
+      <line x1="100" y1="70" x2="100" y2="76"/>
+    </g>
+  </g>
+</svg>

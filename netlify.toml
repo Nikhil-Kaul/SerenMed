@@ -1,0 +1,9 @@
+# Netlify configuration for the Seren Med Lounge static site.
+# The whole repo root is published as-is (plain HTML/CSS/JS — no build step).
+
+[build]
+  publish = "."
+  command = ""
+
+# Netlify automatically serves /about from about.html and uses 404.html
+# for missing pages, matching the clean-URL behavior of the Apache .htaccess.
