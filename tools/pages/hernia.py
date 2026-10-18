@@ -1,0 +1,150 @@
+PAGE = {
+    "slug": "hernia-treatment-types-surgery",
+    "title": "Hernia Treatment in Bengaluru | Seren Med Lounge",
+    "description": "Learn about inguinal, umbilical, incisional, femoral, epigastric, hiatal and other hernias, their symptoms, diagnosis and treatment options in Bengaluru.",
+    "label": "General &amp; Laparoscopic Surgery",
+    "crumb_parent": ("General &amp; Laparoscopic Surgery", "/laparoscopic-surgery"),
+    "crumb": "Hernia",
+    "h1": "Hernia? Understand What It Is, and What You Should Do About It.",
+    "intro": "A hernia is common. The right treatment depends on the type of hernia, its symptoms, its size and on you. Here is a clear guide, from the first bulge to recovery.",
+    "chips": ["Inguinal", "Umbilical", "Incisional", "Femoral", "Hiatus", "Recurrent"],
+    "conditions": ["Hernia", "Inguinal hernia", "Umbilical hernia", "Incisional hernia", "Femoral hernia", "Hiatus hernia"],
+    "sections": [
+        {"id": "overview", "title": "A Lump Is Not the Diagnosis", "toc": "Overview", "blocks": [
+            ("lead", "A swelling or bulge in your abdomen or groin can be unsettling. Sometimes it is painless and appears only when you stand, cough or strain. Sometimes it causes pain, heaviness or discomfort. A hernia happens when tissue pushes through a weak area of the abdominal wall or diaphragm. The important question is not only <strong>\"Do I have a hernia?\"</strong> but <strong>\"What type is it, and what is the safest and most appropriate way to manage it?\"</strong>"),
+        ]},
+        {"id": "symptoms", "title": "Start With What You Are Experiencing", "toc": "Symptoms", "blocks": [
+            ("list", [
+                "A lump or bulge in the groin",
+                "A swelling around the navel",
+                "A bulge at the scar of a previous operation",
+                "A lump in the upper abdomen",
+                "Groin discomfort or pain",
+                "Pain or heaviness that increases with coughing, lifting or straining",
+                "A swelling that appears when standing and goes back when lying down",
+                "A swelling that stays out or has become painful",
+                "Heartburn, regurgitation or difficulty swallowing, which may be linked to a hiatus hernia but can have other causes",
+            ]),
+        ]},
+        {"id": "types", "title": "What Types of Hernia Are There?", "toc": "Types of hernia", "blocks": [
+            ("cards", [
+                ("Inguinal hernia", "In the groin. One of the most common abdominal-wall hernias, more frequent in men.", None, None),
+                ("Femoral hernia", "Lower in the groin or upper thigh. It can carry a higher risk of complications than many inguinal hernias, so it should be assessed promptly.", None, None),
+                ("Umbilical hernia", "At or around the navel. Common after pregnancy and with weight gain.", None, None),
+                ("Epigastric hernia", "Through the upper abdominal wall, usually between the breastbone and the navel.", None, None),
+                ("Incisional hernia", "At or near the scar of a previous abdominal operation. It can appear months or years later.", None, None),
+                ("Spigelian hernia", "Through the side of the abdominal wall. It can be less obvious from the outside.", None, None),
+                ("Parastomal hernia", "Develops around a stoma.", None, None),
+                ("Hiatus hernia", "Part of the stomach moves up through the diaphragm into the chest. Symptoms and treatment differ from abdominal-wall hernias.", "/services/hiatus-hernia-repair-surgery-everything-you-need-to-know", None),
+            ]),
+        ]},
+        {"id": "location", "title": "Hernia by Location", "toc": "Hernia by location", "blocks": [
+            ("table", ["Where you notice it", "Possible hernia type"], [
+                ["Groin bulge", "Inguinal or femoral hernia"],
+                ["Around the navel", "Umbilical hernia"],
+                ["Upper middle abdomen", "Epigastric hernia"],
+                ["At a previous operation scar", "Incisional hernia"],
+                ["Side of the abdominal wall", "Spigelian hernia"],
+                ["Around a stoma", "Parastomal hernia"],
+                ["Upper abdominal or chest symptoms", "A hiatus hernia may be considered; these symptoms also have other causes"],
+            ], "Location can suggest a type of hernia, but this table is not a diagnosis."),
+        ]},
+        {"id": "causes", "title": "What Causes a Hernia?", "toc": "Causes", "blocks": [
+            ("list", [
+                "Weakness in the abdominal wall or diaphragm",
+                "Increased pressure inside the abdomen",
+                "Previous abdominal surgery",
+                "Age-related tissue changes",
+                "Pregnancy",
+                "Chronic cough or repeated straining",
+                "Constipation and straining on the toilet",
+                "Heavy lifting, which can make an existing weakness more noticeable",
+            ]),
+        ]},
+        {"id": "when-treatment", "title": "When Does a Hernia Need Treatment?", "toc": "When treatment is needed", "blocks": [
+            ("p", "Not every hernia needs immediate surgery. Management depends on the type of hernia, your symptoms, the examination findings, the risk of complications and your own circumstances. Some hernias with few symptoms can be watched carefully in selected patients, while symptomatic or complicated hernias usually warrant repair."),
+            ("callout", "The decision should be individual, not driven by the word \"hernia\" alone."),
+        ]},
+        {"id": "emergency", "title": "When a Hernia May Be an Emergency", "toc": "Emergency signs", "blocks": [
+            ("alert", "Sudden severe pain or a painful swelling that will not go back? Seek urgent medical care.", [
+                "A sudden painful or tender bulge",
+                "A swelling that has become difficult or impossible to push back",
+                "Severe abdominal pain",
+                "Persistent vomiting or a swollen abdomen",
+                "Being unable to pass stool or gas",
+            ]),
+            ("p", "These can be warning signs that the hernia is trapped (incarcerated) or that the bowel is blocked, and need urgent assessment."),
+        ]},
+        {"id": "diagnosis", "title": "How Is a Hernia Diagnosed?", "toc": "Diagnosis", "blocks": [
+            ("p", "Diagnosis usually starts with your history and a physical examination. The doctor may examine the swelling while you are standing and ask you to cough or strain. An ultrasound, CT or MRI scan may be used when the diagnosis is uncertain, the hernia is hard to assess, or more detail about the anatomy is needed."),
+            ("p", "Not every patient needs a scan. Tests are chosen to answer a specific clinical question."),
+        ]},
+        {"id": "treatment", "title": "Hernia Treatment Options", "toc": "Treatment options", "blocks": [
+            ("deflist", [
+                ("Watchful waiting:", "may be appropriate for selected patients with certain hernias that cause few symptoms, after a medical assessment."),
+                ("Hernia repair:", "surgery may be recommended when symptoms, complications, enlargement or the effect on daily life make repair appropriate."),
+                ("Open repair:", "an established approach for many hernias."),
+                ("Laparoscopic repair:", "minimally invasive repair through small incisions. Suitability depends on the hernia type, previous operations and your health."),
+                ("Mesh or non-mesh repair:", "the choice depends on the type of hernia, tissue quality, recurrence risk and other factors. Mesh is commonly used in adult hernia repair, but the decision is individual."),
+            ]),
+            ("p", "Many hernia repairs can be planned as <a href=\"/daycare-surgery\" style=\"color:var(--navy);text-decoration:underline;\">daycare surgery</a>, depending on the hernia and your health. Read more about the operation itself on our <a href=\"/services/hernia-all-types-surgery-everything-you-need-to-know\" style=\"color:var(--navy);text-decoration:underline;\">hernia surgery page</a>."),
+        ]},
+        {"id": "why-type-matters", "title": "Why the Type of Hernia Matters", "toc": "Why the type matters", "blocks": [
+            ("list", [
+                "Inguinal, femoral, umbilical and incisional hernias have different anatomy and repair considerations.",
+                "Previous abdominal surgery can influence the choice of approach.",
+                "A recurrent hernia may need a different strategy from a first-time hernia.",
+                "Large or complex abdominal-wall defects may need specialised reconstruction.",
+                "A hiatus hernia is anatomically different from an abdominal-wall hernia and follows a separate treatment pathway.",
+            ]),
+        ]},
+        {"id": "recurrent", "title": "Recurrent or Complex Hernia", "toc": "Recurrent hernia", "blocks": [
+            ("p", "A hernia that returns after a previous repair deserves careful assessment. The surgeon needs to understand the previous operation, where any mesh was placed, the size of the defect, the abdominal-wall anatomy and the reason for recurrence before choosing a repair strategy. Complex abdominal-wall hernias may need advanced planning."),
+        ]},
+        {"id": "leave-it", "title": "\"Can I Just Leave My Hernia Alone?\"", "toc": "Can I leave it alone?", "blocks": [
+            ("p", "Sometimes observation is reasonable. Sometimes repair is advisable. It depends on the specific hernia and on you. A small or painless hernia is not automatically an emergency, but a hernia that is painful, growing, recurrent, hard to push back or affecting daily life should be checked."),
+            ("callout", "Don't let fear decide. Don't let the absence of pain decide. Get the hernia assessed."),
+        ]},
+        {"id": "approach", "title": "The Seren Approach", "toc": "Our approach", "blocks": [
+            ("steps", [
+                ("Understand", "We listen to what you have noticed and how it affects you."),
+                ("Diagnose", "We establish the type, location and significance of the hernia."),
+                ("Personalise", "We consider your symptoms, anatomy, previous surgery, health and priorities."),
+                ("Treat", "If repair is appropriate, we explain the surgical approaches available."),
+                ("Follow up", "Recovery, activity and follow-up are part of the treatment."),
+            ]),
+            ("doctor", "anil"),
+        ]},
+        {"id": "see-surgeon", "title": "When Should You See a Surgeon?", "toc": "When to see a surgeon", "blocks": [
+            ("list", [
+                "You have a new lump or bulge in the groin or abdomen",
+                "The swelling is getting bigger",
+                "It causes pain or discomfort",
+                "It affects your activity, exercise or work",
+                "It has become difficult to push back",
+                "A hernia has come back after a previous repair",
+                "You have a swelling at a previous surgical scar",
+            ]),
+        ]},
+        {"id": "faqs", "title": "Hernia FAQs", "toc": "FAQs", "blocks": [
+            ("faq", [
+                ("What is a hernia?", "A hernia is when tissue, such as fat or part of the bowel, pushes through a weak area in the wall of the abdomen or the diaphragm, often showing as a bulge."),
+                ("Does every hernia need surgery?", "No. Some hernias with few symptoms can be watched in selected patients. Hernias that cause symptoms, are growing, or are at risk of complications usually need repair. The decision is made after examination."),
+                ("Can a hernia heal on its own?", "An adult hernia does not usually close by itself. Some umbilical hernias in infants close naturally, which is different."),
+                ("Can I exercise with a hernia?", "Gentle activity is usually fine, but heavy lifting and straining can make symptoms worse. Ask your doctor what is safe for your type of hernia."),
+                ("Is laparoscopic hernia surgery better than open surgery?", "Neither is best for everyone. Laparoscopic repair often allows a quicker recovery, while open repair is the better choice in some cases. It depends on the type of hernia, previous operations and your health."),
+                ("Is mesh safe for hernia repair?", "Mesh is widely used in adult hernia repair to reduce the chance of recurrence. Like any implant it has potential risks, which your surgeon will discuss with you. Whether mesh is used depends on your hernia."),
+                ("How long does recovery take?", "It varies with the type of repair and your health. Many people return to light activity within days, with heavier lifting avoided for longer. Your surgeon will give you a plan for your case."),
+                ("Can a hernia come back after surgery?", "Recurrence is possible after any hernia repair, although careful technique lowers the risk. Avoiding heavy strain during recovery also helps."),
+                ("When is a hernia an emergency?", "Sudden severe pain, a swelling that will not go back, vomiting, a swollen abdomen or being unable to pass stool or gas need urgent medical care."),
+            ]),
+        ]},
+    ],
+    "book_title": "You Don't Have to Live With the Uncertainty",
+    "book_text": "A lump may be small. The questions around it may not be. If you think you may have a hernia, or a previous repair is causing new symptoms, the first step is simply to understand what is happening. Book a consultation at Seren Med Lounge.",
+    "related": [
+        ("Hernia Surgery", "/services/hernia-all-types-surgery-everything-you-need-to-know", "hernia.png", "How hernia repair is done, recovery and aftercare."),
+        ("Hiatus Hernia &amp; Acid Reflux", "/services/hiatus-hernia-repair-surgery-everything-you-need-to-know", "hernia.png", "Reflux, heartburn and hiatus hernia repair."),
+        ("Acidity, Bloating &amp; Indigestion", "/digestive-health-acidity-bloating-indigestion", "gallbladder.png", "A symptom-led guide to digestive problems."),
+    ],
+}

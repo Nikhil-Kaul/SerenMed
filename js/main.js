@@ -139,9 +139,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     tabs.forEach(tab => {
       tab.addEventListener('click', () => {
-        tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+        tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
         tab.classList.add('active');
-        tab.setAttribute('aria-selected', 'true');
+        tab.setAttribute('aria-pressed', 'true');
         apply(tab.dataset.filter);
       });
     });
@@ -174,6 +174,9 @@ document.addEventListener('DOMContentLoaded', () => {
   /* -------- CONTACT FORM VALIDATION -------- */
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
+    // send people back to the thank-you page on whichever domain this site is served from
+    const nextField = contactForm.querySelector('input[name="_next"]');
+    if (nextField && /^https?:$/.test(location.protocol)) nextField.value = location.origin + '/thank-you';
     contactForm.addEventListener('submit', function(e) {
       e.preventDefault();
       let valid = true;
@@ -185,18 +188,18 @@ document.addEventListener('DOMContentLoaded', () => {
       const requiredFields = this.querySelectorAll('[required]');
       requiredFields.forEach(field => {
         const errEl = field.closest('.form-group')?.querySelector('.form-error');
-        if (!field.value.trim()) {
+        if (field.type === 'checkbox' ? !field.checked : !field.value.trim()) {
           valid = false;
           field.style.borderColor = 'var(--red)';
-          if (errEl) { errEl.style.display = 'block'; errEl.textContent = 'This field is required.'; }
+          if (errEl) { errEl.style.display = 'block'; errEl.textContent = field.type === 'checkbox' ? 'Please tick this box so we can contact you.' : 'This field is required.'; }
         } else if (field.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value)) {
           valid = false;
           field.style.borderColor = 'var(--red)';
           if (errEl) { errEl.style.display = 'block'; errEl.textContent = 'Please enter a valid email.'; }
-        } else if (field.type === 'tel' && !/^[6-9]\d{9}$/.test(field.value.replace(/\s/g, ''))) {
+        } else if (field.type === 'tel' && !/^(?:(?:\+?91|0)?[6-9]\d{9}|\+\d{8,15})$/.test(field.value.replace(/[\s-]/g, ''))) {
           valid = false;
           field.style.borderColor = 'var(--red)';
-          if (errEl) { errEl.style.display = 'block'; errEl.textContent = 'Please enter a valid 10-digit mobile number.'; }
+          if (errEl) { errEl.style.display = 'block'; errEl.textContent = 'Please enter a valid mobile number (international numbers: start with + and the country code).'; }
         } else {
           field.style.borderColor = '';
           if (errEl) errEl.style.display = 'none';
@@ -212,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Real-time validation clearing
     contactForm.querySelectorAll('input, select, textarea').forEach(field => {
-      field.addEventListener('input', () => {
+      field.addEventListener(field.type === 'checkbox' ? 'change' : 'input', () => {
         field.style.borderColor = '';
         const errEl = field.closest('.form-group')?.querySelector('.form-error');
         if (errEl) errEl.style.display = 'none';
@@ -351,9 +354,68 @@ document.addEventListener('DOMContentLoaded', () => {
   const decide = (value) => {
     try { localStorage.setItem(KEY, value); } catch (e) {}
     box.classList.remove('show');
+    if (value === 'all') document.dispatchEvent(new Event('seren:consent-all'));
   };
   const accept = document.getElementById('cookieAccept');
   const essential = document.getElementById('cookieEssential');
   if (accept) accept.addEventListener('click', () => decide('all'));
   if (essential) essential.addEventListener('click', () => decide('essential'));
+});
+
+/* -------- HERO VIDEO: load after the page so it never delays first paint -------- */
+window.addEventListener('load', () => {
+  const v = document.querySelector('video[data-src]');
+  if (!v) return;
+  const start = () => {
+    v.src = v.dataset.src;
+    v.removeAttribute('data-src');
+    v.play().catch(() => {});
+  };
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  ('requestIdleCallback' in window) ? requestIdleCallback(start, { timeout: 1500 }) : setTimeout(start, 600);
+});
+
+/* -------- CONTACT BUTTON (Call / WhatsApp) -------- */
+document.addEventListener('DOMContentLoaded', () => {
+  const fab = document.getElementById('contactFab');
+  if (!fab) return;
+  const toggle = fab.querySelector('.contact-fab-toggle');
+  const menu = fab.querySelector('.contact-fab-menu');
+  const options = fab.querySelectorAll('.contact-fab-option');
+  const setOpen = (open) => {
+    fab.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-hidden', String(!open));
+    options.forEach(o => o.tabIndex = open ? 0 : -1);
+  };
+  toggle.addEventListener('click', (e) => { e.stopPropagation(); setOpen(!fab.classList.contains('open')); });
+  options.forEach(o => o.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('click', (e) => { if (!fab.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { setOpen(false); toggle.focus(); } });
+});
+
+/* -------- GOOGLE MAP: only loads after consent or a tap on "Show map" -------- */
+document.addEventListener('DOMContentLoaded', () => {
+  const holders = document.querySelectorAll('.map-consent[data-map-src]');
+  if (!holders.length) return;
+  const load = (h) => {
+    if (!h.dataset.mapSrc) return;
+    const f = document.createElement('iframe');
+    f.src = h.dataset.mapSrc;
+    f.title = h.dataset.mapTitle || 'Map';
+    f.loading = 'lazy';
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    f.allowFullscreen = true;
+    h.replaceChildren(f);
+    h.classList.add('loaded');
+    delete h.dataset.mapSrc;
+  };
+  let consent = null;
+  try { consent = localStorage.getItem('seren-cookie-consent'); } catch (e) {}
+  holders.forEach(h => {
+    if (consent === 'all') load(h);
+    const btn = h.querySelector('[data-load-map]');
+    if (btn) btn.addEventListener('click', () => load(h));
+  });
+  document.addEventListener('seren:consent-all', () => holders.forEach(load));
 });

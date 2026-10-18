@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- original stomach (removed part) -->
+  <path d="M46 12 H60 V30 C80 30 100 42 103 62 C106 82 96 100 78 106 C60 112 40 106 31 92 C22 78 24 58 32 46 C36 40 41 36 46 33 Z"
+        fill="#FFF2ED" stroke="#E8A79F" stroke-width="3" stroke-dasharray="7 6"/>
+  <!-- sleeve -->
+  <path d="M53 12 C53 30 52 40 50 52 C47 70 50 88 66 96 C78 102 92 98 98 90"
+        fill="none" stroke="#CE4844" stroke-width="24" stroke-linecap="round"/>
+  <path d="M53 12 C53 30 52 40 50 52 C47 70 50 88 66 96 C78 102 92 98 98 90"
+        fill="none" stroke="#FA8F9A" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 60 C46 70 47 78 52 85" fill="none" stroke="#FFC7CE" stroke-width="5" stroke-linecap="round"/>
+  <!-- staple line -->
+  <g fill="#B84742">
+    <circle cx="64" cy="44" r="2.2"/><circle cx="63" cy="54" r="2.2"/><circle cx="62" cy="64" r="2.2"/>
+    <circle cx="64" cy="74" r="2.2"/><circle cx="70" cy="83" r="2.2"/><circle cx="80" cy="87" r="2.2"/><circle cx="90" cy="84" r="2.2"/>
+  </g>
+</svg>

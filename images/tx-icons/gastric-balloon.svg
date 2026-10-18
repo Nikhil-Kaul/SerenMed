@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- stomach -->
+  <path d="M42 8 H56 V28 C58 36 62 42 70 46 C80 50 92 48 100 44 C110 40 118 48 116 62 C114 82 98 102 74 106 C50 110 28 98 24 76 C21 58 28 42 42 34 Z"
+        fill="#FA8F9A" stroke="#CE4844" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M108 52 C116 44 118 36 116 28" fill="none" stroke="#CE4844" stroke-width="12" stroke-linecap="round"/>
+  <path d="M108 52 C116 44 118 36 116 28" fill="none" stroke="#FA8F9A" stroke-width="6" stroke-linecap="round"/>
+  <!-- balloon -->
+  <circle cx="62" cy="76" r="22" fill="#FFF7F4" stroke="#B84742" stroke-width="3.5"/>
+  <ellipse cx="54" cy="68" rx="7" ry="5" fill="#FFFFFF" transform="rotate(-30 57 61)"/>
+  <path d="M62 54 V49" stroke="#B84742" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="62" cy="47" r="3" fill="#B84742"/>
+</svg>

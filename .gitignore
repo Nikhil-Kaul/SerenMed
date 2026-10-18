@@ -11,3 +11,8 @@ __pycache__/
 
 # Logs
 *.log
+
+# Client source documents (private, never publish)
+Documents by ANil/
+# Python cache
+__pycache__/

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11382B"/><stop offset="1" stop-color="#0E2F22"/></linearGradient>
+    <radialGradient id="glow" cx="0.475" cy="0.4852941176470588" r="0.55"><stop offset="0" stop-color="#D7B788" stop-opacity="0.22"/><stop offset="1" stop-color="#D7B788" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E5CBA2" stop-opacity="0.55"/><stop offset="1" stop-color="#E5CBA2" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#D7B788" opacity="0.10"/></pattern>
+  </defs>
+  <rect width="800" height="680" fill="url(#bg)"/>
+  <rect width="800" height="680" fill="url(#dots)"/>
+  <rect width="800" height="680" fill="url(#glow)"/>
+  <g fill="none" stroke="#D7B788" stroke-opacity="0.10" stroke-width="1.5">
+    <circle cx="380" cy="330" r="170"/><circle cx="380" cy="330" r="250"/><circle cx="380" cy="330" r="330"/>
+  </g>
+
+  <path d="M300 60 C272 160 266 260 296 330 C318 382 322 452 322 520 C320 576 336 604 366 604 L590 604 C626 602 628 556 592 550 L452 530 C404 520 378 494 374 444 C370 330 372 200 384 60"
+        fill="#F6EEDC" fill-opacity="0.05" stroke="#D7B788" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- veins -->
+  <g fill="none" stroke="#E5CBA2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7">
+    <path d="M344 560 C340 500 352 470 340 430 C330 396 350 380 338 344 C326 306 346 284 336 240 C330 210 344 170 340 110"/>
+    <path d="M338 344 C320 330 312 300 300 286"/>
+    <path d="M340 430 C356 420 362 400 366 380"/>
+    <path d="M336 240 C352 226 360 206 362 180"/>
+    <path d="M344 560 C380 566 430 572 470 574"/>
+  </g>
+  <!-- varicose segment -->
+  <path d="M338 344 C318 360 360 372 340 390 C320 408 360 418 340 430" fill="none" stroke="#D7B788" stroke-width="5" stroke-linecap="round"/>
+  <!-- laser fibre along the vein -->
+  <path d="M340 110 C344 170 330 210 336 240" fill="none" stroke="#F6EEDC" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="336" cy="240" r="34" fill="url(#spot)"/>
+  <circle cx="336" cy="240" r="6" fill="#F6EEDC"/>
+  <line x1="340" y1="40" x2="340" y2="110" stroke="#D7B788" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

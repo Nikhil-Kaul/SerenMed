@@ -13,6 +13,12 @@ DirectoryIndex index.html
   RewriteEngine On
   RewriteBase /
 
+  # 0. Moved pages (301)
+  RewriteRule ^services/laparoscopic-gynecologic-surgeries/?$ /services/lipoma-excision [R=301,L]
+  RewriteRule ^patient-stories/?$ /about#reviews [R=301,NE,L]
+
+  RewriteRule ^tools/ - [R=404,L]
+
   # 1. Force HTTPS
   RewriteCond %{HTTPS} off
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

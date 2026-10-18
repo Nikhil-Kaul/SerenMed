@@ -1,0 +1,142 @@
+PAGE = {
+    "slug": "piles-fissure-fistula-abscess-colorectal-conditions",
+    "title": "Piles, Fissure & Fistula Care, Bengaluru | Seren Med Lounge",
+    "description": "Bleeding, anal pain, swelling or discharge? Piles, fissure, perianal abscess, fistula and other colorectal conditions, and when to get checked, in Bengaluru.",
+    "label": "Piles &amp; Anal Care",
+    "crumb_parent": ("Piles &amp; Anal Care", "/services#piles"),
+    "crumb": "Piles, Fissure &amp; Fistula",
+    "h1": "Bleeding, Pain, a Lump or Discharge Around the Anus?",
+    "intro": "It may be piles. But it may not be. These symptoms are common and have several possible causes. The important thing is not to guess, but to find out what is actually causing them.",
+    "chips": ["Piles", "Fissure", "Fistula", "Perianal abscess", "Rectal bleeding", "Private &amp; confidential"],
+    "bar": "Colorectal care led by our surgical team · Founded by Dr. Anil S Mehta, FRCS (Edinburgh, UK)",
+    "conditions": ["Haemorrhoids", "Anal fissure", "Anal fistula", "Perianal abscess", "Rectal bleeding"],
+    "sections": [
+        {"id": "overview", "title": "Don't Just Treat the Symptom. Understand the Cause.", "toc": "Overview", "blocks": [
+            ("lead", "Pain while passing stool. Blood on the toilet paper. A swelling that comes and goes. Persistent itching. A painful lump. Pus or discharge. These symptoms are common, but they can have several causes. Treatment works best when it is based on an actual diagnosis, not an assumption."),
+        ]},
+        {"id": "symptoms", "title": "Start With What You Are Experiencing", "toc": "Symptoms", "blocks": [
+            ("list", [
+                "Bleeding during or after passing stool",
+                "Pain while passing stool",
+                "A painful lump or swelling",
+                "Pus or a persistent discharge",
+                "Itching or irritation",
+                "A change in bowel habits",
+                "Symptoms that keep coming back",
+            ]),
+        ]},
+        {"id": "causes", "title": "What Could Be Causing Your Symptoms?", "toc": "Possible causes", "blocks": [
+            ("cards", [
+                ("Piles (haemorrhoids)", "Swollen blood vessels in and around the anus. Often cause painless bright-red bleeding or a lump that comes out.", "/services/piles-hemorrhoids-treatment", "piles.png"),
+                ("Anal fissure", "A small tear in the lining of the anus, typically causing sharp pain during and after passing stool.", "/services/anal-fissure", "fissure.png"),
+                ("Perianal abscess", "A painful collection of pus near the anus, often with swelling, redness and sometimes fever.", "/services/perianal-abscess", "fistula.png"),
+                ("Anal fistula", "A small tunnel between the inside of the anal canal and the skin, often after an abscess, causing recurring discharge.", "/services/anal-fistula", "fistula.png"),
+                ("Pilonidal sinus", "An infected tract in the skin near the tailbone, causing pain, swelling and discharge.", "/services/pilonidal-sinus-treatment", "pilonidal_sinus.png"),
+                ("Rectal prolapse &amp; other conditions", "Less common conditions that can cause similar symptoms and need specialist examination.", None, None),
+            ]),
+        ]},
+        {"id": "more-than-piles", "title": "When It May Be More Than \"Just Piles\"", "toc": "More than piles?", "blocks": [
+            ("p", "Most of these symptoms do not mean anything serious. But persistent, recurrent or unexplained symptoms should not simply be put down to piles. Please get checked if you notice:"),
+            ("list", [
+                "Persistent or recurrent rectal bleeding",
+                "A persistent change in bowel habits",
+                "Unexplained weight loss",
+                "Unexplained anaemia (low haemoglobin)",
+                "Ongoing abdominal or rectal symptoms",
+                "A family history of bowel cancer or other risk factors",
+                "Symptoms that continue despite treatment",
+            ]),
+        ]},
+        {"id": "cancer", "title": "Could It Be Cancer?", "toc": "Could it be cancer?", "blocks": [
+            ("p", "Most people with bleeding, pain or a lump around the anus do not have cancer. However, some symptoms can overlap with anal or bowel (colorectal) cancer. The important thing is not to panic, and not to assume automatically that the problem is piles. Piles do not turn into cancer, but the two can cause similar symptoms, which is why an examination matters."),
+        ]},
+        {"id": "symptom-guide", "title": "Symptom and Possible Cause", "toc": "Symptom guide", "blocks": [
+            ("table", ["What you notice", "Possible causes"], [
+                ["Bright-red bleeding", "Piles, fissure and other causes"],
+                ["Sharp pain while passing stool", "Fissure and other causes"],
+                ["Painful swelling", "Abscess, a thrombosed (clotted) pile and other causes"],
+                ["Pus or discharge", "Abscess or fistula"],
+                ["Recurring swelling near the anus", "Fistula or recurrent abscess"],
+                ["Persistent change in bowel habits", "Several bowel conditions, including colorectal disease"],
+                ["Bleeding with unexplained weight loss or anaemia", "Needs medical assessment"],
+            ], "Possible causes only. This is not a diagnosis."),
+        ]},
+        {"id": "treating-as-piles", "title": "\"I've Been Treating It as Piles...\"", "toc": "Treating it as piles?", "blocks": [
+            ("p", "The bleeding settles, then comes back. An ointment helps for a while, then the symptoms return. You assume it is piles. But has anyone actually confirmed the diagnosis?"),
+            ("callout", "If symptoms keep returning, let's find out why."),
+        ]},
+        {"id": "diagnosis", "title": "How Do We Find Out What Is Happening?", "toc": "Diagnosis", "blocks": [
+            ("steps", [
+                ("History", "Your symptoms, bowel habits, diet and medical history."),
+                ("Examination", "A gentle, private anorectal examination, explained before it starts."),
+                ("Targeted tests", "Proctoscopy, colonoscopy, imaging or biopsy only when needed."),
+                ("Diagnosis", "A clear explanation of what is causing your symptoms."),
+                ("Treatment plan", "Options discussed with you, from simple measures to procedures."),
+            ]),
+            ("p", "Not everyone needs every test. Investigations are guided by your symptoms, examination findings, age, medical history and risk factors."),
+        ]},
+        {"id": "treatment", "title": "Treatment Depends on the Diagnosis", "toc": "Treatment", "blocks": [
+            ("deflist", [
+                ("Piles:", "from diet and bowel-habit changes to office procedures such as banding, or surgery for selected patients."),
+                ("Anal fissure:", "usually starts with bowel-habit measures and medicines; procedures are considered for chronic or persistent fissures."),
+                ("Perianal abscess:", "an abscess with pus usually needs drainage. Antibiotics alone are often not enough."),
+                ("Anal fistula:", "treatment is planned around the anatomy of the fistula and its relation to the sphincter muscle; different procedures, including laser options, suit different fistulas."),
+                ("Colorectal or anal cancer:", "if suspected, prompt investigation and specialist, multidisciplinary care are arranged."),
+            ]),
+            ("p", "Many of these procedures can be done as <a href=\"/daycare-surgery\" style=\"color:var(--navy);text-decoration:underline;\">daycare surgery</a>, so you go home the same day."),
+        ]},
+        {"id": "approach", "title": "The Seren Approach", "toc": "Our approach", "blocks": [
+            ("steps", [
+                ("Understand", "We listen to your symptoms and concerns."),
+                ("Diagnose", "We establish what is actually causing them."),
+                ("Personalise", "Treatment is chosen for the condition, its severity and your circumstances."),
+                ("Treat", "Medical, procedural or surgical options are explained and agreed with you."),
+                ("Follow up", "Recovery and follow-up remain part of your care."),
+            ]),
+            ("doctor", "prashanth"),
+        ]},
+        {"id": "when-to-see", "title": "When Should You Seek Medical Attention?", "toc": "When to see a doctor", "blocks": [
+            ("list", [
+                "Recurrent rectal bleeding",
+                "Persistent anal pain",
+                "A new or persistent lump",
+                "Pus or discharge",
+                "Recurring swelling around the anus",
+                "A persistent change in bowel habits",
+                "Unexplained weight loss or anaemia",
+                "Symptoms that do not improve with treatment",
+            ]),
+            ("alert", "Seek urgent medical care for:", [
+                "Severe or rapidly worsening pain",
+                "Heavy bleeding",
+                "Fever with a painful swelling",
+                "Fainting or marked weakness",
+            ]),
+        ]},
+        {"id": "embarrassed", "title": "You Don't Have to Feel Embarrassed", "toc": "No need for embarrassment", "blocks": [
+            ("p", "Many people delay seeking help because they feel uncomfortable talking about problems around the anus or bowel. That is completely understandable. These are medical conditions, and they are assessed professionally, respectfully and in private at Seren Med Lounge. You can ask for a chaperone at any time."),
+            ("callout", "You don't have to know what's wrong. You just have to take the first step."),
+        ]},
+        {"id": "faqs", "title": "Frequently Asked Questions", "toc": "FAQs", "blocks": [
+            ("faq", [
+                ("Is every case of rectal bleeding piles?", "No. Piles are a common cause, but fissures, other anal conditions and, less commonly, bowel disease can also cause bleeding. Persistent or recurrent bleeding should be examined."),
+                ("Can an anal fissure heal without surgery?", "Many fissures heal with softer stools, fibre, fluids, sitz baths and prescribed medicines. Chronic fissures that do not heal may need a procedure."),
+                ("What is the difference between piles and a fissure?", "Piles are swollen blood vessels and often bleed without much pain. A fissure is a small tear and usually causes sharp pain during and after passing stool."),
+                ("What is a perianal abscess?", "A collection of pus near the anus, usually from an infected gland. It causes a painful, swollen and sometimes hot lump, and may come with fever."),
+                ("Does an abscess always need drainage?", "An established abscess with pus usually needs to be drained. Antibiotics may be added, but on their own they are often not enough."),
+                ("What is an anal fistula?", "A small tunnel connecting the inside of the anal canal to the skin near the anus. It often follows an abscess and causes recurring discharge."),
+                ("Does every fistula need surgery?", "Most fistulas need a procedure to heal. The type of procedure depends on the fistula's path and its relation to the sphincter muscles."),
+                ("Can piles turn into cancer?", "No. Piles do not turn into cancer. But some symptoms of piles and bowel cancer overlap, so persistent symptoms should be checked."),
+                ("Does rectal bleeding always mean cancer?", "No. Most rectal bleeding has a benign cause. It should still be assessed, especially if it is recurrent or comes with weight loss, anaemia or a change in bowel habit."),
+                ("When should I see a doctor for rectal bleeding?", "If bleeding is recurrent, persistent, heavy, or comes with other symptoms such as weight loss, anaemia or a change in bowel habit. Heavy bleeding or fainting needs urgent care."),
+            ]),
+        ]},
+    ],
+    "book_title": "You Don't Have to Know What's Wrong",
+    "book_text": "You don't need to decide whether it is piles, a fissure, a fistula or something else. You don't need to diagnose yourself from the internet. Just take the first step toward understanding what is happening. Book a private consultation at Seren Med Lounge.",
+    "related": [
+        ("Piles", "/services/piles-hemorrhoids-treatment", "piles.png", "Treatment options for haemorrhoids, from diet to surgery."),
+        ("Anal Fissure", "/services/anal-fissure", "fissure.png", "Medical treatment first, with procedures for chronic fissures."),
+        ("Anal Fistula", "/services/anal-fistula", "fistula.png", "Treatment planned around the anatomy of the fistula."),
+    ],
+}

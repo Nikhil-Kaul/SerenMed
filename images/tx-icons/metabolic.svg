@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- liver -->
+  <path d="M14 58 C12 42 30 32 54 32 C76 32 102 30 112 42 C120 52 108 64 90 72 C74 79 62 94 46 94 C28 94 16 78 14 58 Z"
+        fill="#FA8F9A" stroke="#CE4844" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M64 33 C62 46 58 58 50 66" fill="none" stroke="#CE4844" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="34" cy="50" rx="9" ry="6" fill="#FFC7CE" transform="rotate(-15 34 50)"/>
+  <!-- fat deposits -->
+  <g fill="#FFE9B8" stroke="#E0B65A" stroke-width="2">
+    <circle cx="40" cy="72" r="5"/><circle cx="54" cy="78" r="3.5"/><circle cx="80" cy="50" r="4.5"/><circle cx="94" cy="44" r="3"/>
+  </g>
+  <!-- blood sugar drop -->
+  <path d="M98 70 C98 70 84 88 84 98 C84 106 90 112 98 112 C106 112 112 106 112 98 C112 88 98 70 98 70 Z"
+        fill="#C0504D" stroke="#8B2E28" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="93" cy="99" rx="3" ry="5" fill="#E58A84"/>
+</svg>

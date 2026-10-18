@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11382B"/><stop offset="1" stop-color="#0E2F22"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4852941176470588" r="0.55"><stop offset="0" stop-color="#D7B788" stop-opacity="0.22"/><stop offset="1" stop-color="#D7B788" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E5CBA2" stop-opacity="0.55"/><stop offset="1" stop-color="#E5CBA2" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#D7B788" opacity="0.10"/></pattern>
+  </defs>
+  <rect width="800" height="680" fill="url(#bg)"/>
+  <rect width="800" height="680" fill="url(#dots)"/>
+  <rect width="800" height="680" fill="url(#glow)"/>
+  <g fill="none" stroke="#D7B788" stroke-opacity="0.10" stroke-width="1.5">
+    <circle cx="400" cy="330" r="170"/><circle cx="400" cy="330" r="250"/><circle cx="400" cy="330" r="330"/>
+  </g>
+
+  <path d="M262 470 C250 400 250 280 262 214 C268 186 290 176 318 180 C380 190 420 196 482 182 C512 176 536 188 540 218 C548 290 548 360 540 420 C536 452 510 466 480 462 C452 458 434 474 432 500 L430 588" fill="none" stroke="#D7B788" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 470 C250 400 250 280 262 214 C268 186 290 176 318 180 C380 190 420 196 482 182 C512 176 536 188 540 218 C548 290 548 360 540 420 C536 452 510 466 480 462 C452 458 434 474 432 500 L430 588" fill="none" stroke="#0F3528" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 470 C250 400 250 280 262 214 C268 186 290 176 318 180 C380 190 420 196 482 182 C512 176 536 188 540 218 C548 290 548 360 540 420 C536 452 510 466 480 462 C452 458 434 474 432 500 L430 588" fill="none" stroke="#E5CBA2" stroke-width="40" stroke-dasharray="2 24" stroke-opacity="0.45"/>
+  <path d="M262 470 C258 500 240 512 224 506" fill="none" stroke="#D7B788" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="430" cy="588" r="56" fill="url(#spot)"/>
+  <circle cx="430" cy="592" r="7" fill="#D7B788"/>
+  <!-- leaf: gentle, private care -->
+  <g transform="translate(600,560) rotate(-30)">
+    <path d="M0 0 C20 -40 60 -44 80 -40 C76 -18 50 18 0 0 Z" fill="#F6EEDC" fill-opacity="0.10" stroke="#D7B788" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M0 0 C26 -14 48 -26 80 -40" fill="none" stroke="#E5CBA2" stroke-width="2"/>
+  </g>
+
+</svg>

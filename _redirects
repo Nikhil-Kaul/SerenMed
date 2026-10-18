@@ -1,0 +1,14 @@
+# Netlify redirects (old URL -> new URL)
+/services/laparoscopic-gynecologic-surgeries  /services/lipoma-excision  301
+/patient-stories  /about#reviews  301!
+
+# Internal files: never served publicly
+/tools/*        /404.html  404!
+/serve.py       /404.html  404!
+/netlify.toml   /404.html  404!
+/.htaccess      /404.html  404!
+/css/style.css  /404.html  404!
+/css/fonts.css  /404.html  404!
+/Documents%20by%20ANil/*  /404.html  404!
+/.gitignore     /404.html  404!
+/.DS_Store      /404.html  404!

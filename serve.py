@@ -13,6 +13,25 @@ import socketserver
 PORT = 8899
 
 
+def _load_global_headers():
+    out, block = [], None
+    try:
+        for line in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '_headers')):
+            if not line.strip() or line.lstrip().startswith('#'):
+                continue
+            if not line.startswith((' ', '\t')):
+                block = line.strip()
+            elif block == '/*' and ':' in line:
+                k, v = line.strip().split(':', 1)
+                out.append((k.strip(), v.strip()))
+    except OSError:
+        pass
+    return out
+
+
+GLOBAL_HEADERS = _load_global_headers()
+
+
 class CleanURLHandler(http.server.SimpleHTTPRequestHandler):
     def translate_path(self, path):
         full = super().translate_path(path)
@@ -20,6 +39,18 @@ class CleanURLHandler(http.server.SimpleHTTPRequestHandler):
         if not full.endswith('/') and os.path.exists(full + '.html'):
             return full + '.html'
         return full
+
+    def end_headers(self):
+        # local preview only: never cache, so edits show up on a normal reload
+        self.send_header('Cache-Control', 'no-store, must-revalidate')
+        # apply the same site-wide security headers Netlify will send (from _headers, "/*" block)
+        for name, value in GLOBAL_HEADERS:
+            if name.lower() == 'strict-transport-security':
+                continue
+            if name.lower() == 'content-security-policy':
+                value = value.replace('; upgrade-insecure-requests', '')  # localhost is plain http
+            self.send_header(name, value)
+        super().end_headers()
 
     def send_error(self, code, message=None, explain=None):
         if code == 404 and os.path.exists(os.path.join(os.getcwd(), '404.html')):
@@ -31,6 +62,8 @@ class CleanURLHandler(http.server.SimpleHTTPRequestHandler):
             return
         super().send_error(code, message, explain)
 
+
+socketserver.ThreadingTCPServer.allow_reuse_address = True
 
 if __name__ == '__main__':
     os.chdir(os.path.dirname(os.path.abspath(__file__)))

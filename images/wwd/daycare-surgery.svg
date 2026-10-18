@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11382B"/><stop offset="1" stop-color="#0E2F22"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4411764705882353" r="0.55"><stop offset="0" stop-color="#D7B788" stop-opacity="0.22"/><stop offset="1" stop-color="#D7B788" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E5CBA2" stop-opacity="0.55"/><stop offset="1" stop-color="#E5CBA2" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#D7B788" opacity="0.10"/></pattern>
+  </defs>
+  <rect width="800" height="680" fill="url(#bg)"/>
+  <rect width="800" height="680" fill="url(#dots)"/>
+  <rect width="800" height="680" fill="url(#glow)"/>
+  <g fill="none" stroke="#D7B788" stroke-opacity="0.10" stroke-width="1.5">
+    <circle cx="400" cy="300" r="170"/><circle cx="400" cy="300" r="250"/><circle cx="400" cy="300" r="330"/>
+  </g>
+
+  <path d="M150 470 A250 250 0 0 1 650 470" fill="none" stroke="#E5CBA2" stroke-width="2.5" stroke-dasharray="3 12" stroke-linecap="round" stroke-opacity="0.8"/>
+  <circle cx="400" cy="215" r="70" fill="url(#spot)"/>
+  <circle cx="400" cy="215" r="34" fill="#D7B788"/>
+  <g stroke="#D7B788" stroke-width="4" stroke-linecap="round"><line x1="452" y1="215" x2="468" y2="215"/><line x1="348" y1="215" x2="332" y2="215"/><line x1="400" y1="163" x2="400" y2="147"/><line x1="436.764" y1="178.236" x2="448.076" y2="166.924"/><line x1="363.236" y1="178.236" x2="351.924" y2="166.924"/><line x1="436.764" y1="251.764" x2="448.076" y2="263.076"/><line x1="363.236" y1="251.764" x2="351.924" y2="263.076"/></g>
+  <line x1="90" y1="470" x2="710" y2="470" stroke="#E5CBA2" stroke-width="2" stroke-opacity="0.6"/>
+  <!-- the center -->
+  <g fill="none" stroke="#D7B788" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M110 470 V372 H230 V470"/><path d="M100 372 H240"/><rect x="152" y="420" width="36" height="50"/></g>
+  <g stroke="#D7B788" stroke-width="5" stroke-linecap="round"><line x1="170" y1="388" x2="170" y2="408"/><line x1="160" y1="398" x2="180" y2="398"/></g>
+  <!-- recovery recliner -->
+  <g fill="none" stroke="#D7B788" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M318 456 H486"/><path d="M330 456 L346 410 C350 400 360 396 370 400 L382 420 H470 C482 420 490 428 488 440 L486 456"/><path d="M336 456 V478 M478 456 V478"/></g>
+  <ellipse cx="364" cy="404" rx="14" ry="9" fill="#F6EEDC" fill-opacity="0.18" stroke="#E5CBA2" stroke-width="2"/>
+  <!-- home -->
+  <g fill="none" stroke="#D7B788" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M590 470 V400 L640 360 L690 400 V470"/><rect x="626" y="424" width="28" height="46"/></g>
+  <circle cx="652" cy="446" r="2.5" fill="#D7B788"/>
+  <!-- same-day markers -->
+  <circle cx="170" cy="470" r="6" fill="#D7B788"/><circle cx="640" cy="470" r="6" fill="#D7B788"/>
+  <g fill="none" stroke="#E5CBA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"><path d="M250 520 H550"/><path d="M536 510 L552 520 L536 530"/></g>
+
+</svg>

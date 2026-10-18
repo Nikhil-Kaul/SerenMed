@@ -1,0 +1,101 @@
+PAGE = {
+    "slug": "international-patients",
+    "top_level": True,
+    "active": "/international-patients",
+    "title": "International Patients | Seren Med Lounge, Bengaluru",
+    "description": "Travelling to India for surgery? Share your reports, have an online consultation with Dr. Anil S Mehta (FRCS) and plan treatment in Bengaluru.",
+    "label": "International Patients",
+    "crumb": "International Patients",
+    "h1": "Specialist Surgical Care in India, Planned Before You Travel",
+    "intro": "For patients and families abroad, and for the hospitals, doctors and facilitators who refer them. Your reports are reviewed first, an online consultation can be arranged, and you receive a clear treatment plan before you decide to travel.",
+    "chips": ["Records reviewed before travel", "Online consultation", "Laparoscopic &amp; GI surgery", "Bariatric &amp; metabolic", "Bengaluru, India"],
+    "conditions": [],
+    "sections": [
+        {"id": "why", "title": "Why Patients Consider Dr. Anil S Mehta", "toc": "Why Seren", "blocks": [
+            ("lead", "A referral should begin with the patient's need. The objective is not to direct anyone toward a predetermined procedure. <strong>Your clinical problem, medical records and circumstances are reviewed first</strong>; only then is an appropriate treatment pathway discussed."),
+            ("list", [
+                "More than 35 years of surgical experience",
+                "FRCS (Edinburgh, UK) and MS (Mumbai)",
+                "Practice in laparoscopic, gastrointestinal, bariatric and metabolic surgery",
+                "Founder and Chairman of Seren Med Lounge, Bengaluru",
+                "Patient-centred decisions, with treatment based on clinical need",
+            ]),
+            ("doctor", "anil"),
+        ]},
+        {"id": "pathway", "title": "A Simple International Pathway", "toc": "How it works", "blocks": [
+            ("steps", [
+                ("Introduce the patient", "Share the patient's name, age, country, contact details and main medical concern."),
+                ("Share the records", "Reports, scans, previous consultations, operative notes and treatment history."),
+                ("Online consultation", "Where appropriate, a video consultation with Dr. Mehta is arranged."),
+                ("Clinical direction", "You receive guidance on the treatment options and next steps before travelling."),
+            ]),
+            ("p", "Treatment suitability, operative plans and expected recovery are confirmed after in-person assessment in Bengaluru."),
+        ]},
+        {"id": "what-can-be-referred", "title": "What Can Be Referred?", "toc": "What can be referred", "blocks": [
+            ("h3", "Laparoscopic &amp; general surgery"),
+            ("list", [
+                "Appendix and appendicitis",
+                "Hernia, including hiatus hernia",
+                "Gallbladder stones",
+                "Abdominal tumours",
+                "Breast lumps and tumours",
+                "Thyroid swellings",
+                "Selected lumps, cysts and tumours",
+                "Selected other minimally invasive procedures",
+            ]),
+            ("h3", "Bariatric &amp; metabolic care"),
+            ("list", [
+                "Laparoscopic metabolic and bariatric surgery",
+                "Intragastric balloon",
+                "Obesity and weight-management evaluation",
+            ]),
+            ("h3", "Other surgical services"),
+            ("list", [
+                "Piles, fissure and fistula",
+                "Varicose veins",
+                "Corns and calluses",
+                "Diabetic foot",
+            ]),
+            ("p", "This is an indicative list. Final suitability is decided after clinical assessment and review of the medical records."),
+        ]},
+        {"id": "what-to-send", "title": "What to Send Us", "toc": "What to send", "blocks": [
+            ("list", [
+                "A short summary of the main problem and how long it has been present",
+                "Recent blood tests and scan reports (ultrasound, CT, MRI), with images if available",
+                "Previous consultation notes, discharge summaries and operative notes",
+                "A list of current medicines and any allergies",
+                "Your country, preferred dates and a contact number with country code",
+            ]),
+            ("p", "Email your records to <a href=\"mailto:serenmedlounge@gmail.com\" style=\"color:var(--navy);text-decoration:underline;\">serenmedlounge@gmail.com</a> or send them on WhatsApp to +91 90363 54361. Your information is handled confidentially and used only to assess your care."),
+        ]},
+        {"id": "partners", "title": "For Hospitals, Doctors &amp; Facilitators", "toc": "For referral partners", "blocks": [
+            ("p", "If you are a hospital, clinic, doctor or medical-travel facilitator, we welcome referral discussions. What you can confidently tell your patients:"),
+            ("list", [
+                "The patient will be assessed individually",
+                "Available medical information can be reviewed before travel where appropriate",
+                "Treatment is recommended according to clinical need, not a predetermined procedure",
+                "The patient receives a clear explanation of the proposed treatment pathway before deciding",
+            ]),
+            ("p", "Contact us by email or WhatsApp to request our partner profile or to discuss a referral."),
+        ]},
+        {"id": "visit", "title": "Planning Your Visit", "toc": "Planning your visit", "blocks": [
+            ("p", "Seren Med Lounge is in Seshadripuram, central Bengaluru, about an hour's drive from Kempegowda International Airport depending on traffic. Our team can guide you on the length of stay to plan around your procedure and follow-up, and on the documents you may need. Please arrange a medical visa where required, as advised by the Indian embassy in your country."),
+        ]},
+        {"id": "faqs", "title": "International Patient FAQs", "toc": "FAQs", "blocks": [
+            ("faq", [
+                ("Can I consult Dr. Mehta before I travel?", "Yes. After you share your records, an online video consultation can be arranged where appropriate."),
+                ("How long will I need to stay in Bengaluru?", "It depends on the procedure and your recovery. We will advise a realistic stay, including time for follow-up, before you book travel."),
+                ("Will I know the cost before travelling?", "After your records are reviewed and your case discussed, we can give you an estimate. The final plan and cost are confirmed after in-person assessment."),
+                ("Can my family accompany me?", "Yes, family members are welcome, and we will keep them informed throughout your care."),
+            ]),
+        ]},
+    ],
+    "book_title": "Start With Your Records",
+    "book_text": "Send your reports by email or WhatsApp, or call us to talk through your situation. We will review them and suggest the next step, including an online consultation where appropriate.",
+    "related": [
+        ("Laparoscopic Surgery", "/laparoscopic-surgery", "appendicectomy.png", "Keyhole surgery, including single-incision and advanced procedures."),
+        ("Weight Loss &amp; Bariatric Surgery", "/weight-loss-bariatric-surgery", "weight_loss.svg", "From medical weight management to bariatric surgery."),
+        ("Hernia (All Types)", "/hernia-treatment-types-surgery", "hernia.png", "Types, symptoms and treatment options."),
+    ],
+    "related_title": "Treatments International Patients Often Ask About",
+}
